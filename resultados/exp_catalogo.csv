@@ -1,0 +1,3 @@
+contenedor,productos,ganancia_optima,voraz_simple,voraz_adaptativo,diferencia_optimo_vs_simple,peso_usado_pct,volumen_usado_pct,certificado,nodos,segundos
+20ft,40,1728300,1728300,1728300,0,82.4,100.0,1,212,0.0065
+40ft,40,2711780,2711300,2711550,480,91.1,100.0,1,396,0.0104

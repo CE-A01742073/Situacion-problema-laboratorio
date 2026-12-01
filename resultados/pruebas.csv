@@ -1,0 +1,16 @@
+#,Escenario,Esperado,Obtenido,Estado
+1,"Ejemplo a mano (600 kg, 3,000 L)","A=2, B=2, C=0 · $52,000 · 600 kg · 2,800 L","A=2, B=2, C=0 · $52,000 · 600 kg · 2,800 L",OK
+2,"Contra fuerza bruta, 500 casos al azar de 2 a 6 productos",500 de 500 con la misma ganancia y los mismos empates,500 de 500 (11 casos tenian empates),OK
+3,"Dos productos identicos, caben 2 unidades","$2,000 con [[0, 2], [1, 1], [2, 0]]","$2,000 con [[0, 2], [1, 1], [2, 0]]",OK
+4,Mismo caso con tope de 2 empates,"2 combinaciones guardadas, aviso de mas empates: True","2 combinaciones guardadas, aviso de mas empates: True",OK
+5,Limite: un producto que no cabe ni una vez,"Gigante=0, Normal=2 · $2,000","Gigante=0, Normal=2 · $2,000",OK
+6,Limite: 0 productos,"$0, soluciones [[]]","$0, soluciones [[]]",OK
+7,Limite: producto agotado y producto sin ganancia,"$0, soluciones [[0, 0]]","$0, soluciones [[0, 0]]",OK
+8,Limite: la carga llena exactamente peso y volumen,"Justo=4 · 100 kg · 1,000 L","Justo=4 · 100 kg · 1,000 L",OK
+9,"Limite: archivos con ganancia negativa, decimales, columna faltante o sin contenedor",4 de 4 rechazados con mensaje de error,4 de 4 rechazados con mensaje de error,OK
+10,"Pesados contra voluminosos (1,000 kg, 5,000 L)","solo pesados 1000 kg y 500 L; solo voluminosos 100 kg y 5,000 L; juntos $18,000 con 990 kg y 4,950 L","solo pesados 1000 kg y 500 L; solo voluminosos 100 kg y 5,000 L; juntos $18,000 con 990 kg y 4,950 L",OK
+11,"Contra programacion dinamica, 40 casos de 8 a 30 productos (fuerza bruta ya no alcanza)",40 de 40 con la misma ganancia,40 de 40,OK
+12,300 productos en contenedores de 20 y 40 pies,"carga valida en menos de 10 s, con optimo comprobado o brecha reportada","20ft: $2,468,550, valida, optimo comprobado, 1.28 s, 108,040 nodos; 40ft: $3,571,050, valida, optimo comprobado, 0.01 s, 714 nodos",OK
+13,Limite de tiempo de 1 ms en un caso de 120 productos,"carga valida, sin certificar, y mejor <= optimo real <= cota","optimo real $2,521,300; con 1 ms: $2,465,350, valida=True, certificado=False, cota $2,522,147",OK
+14,Mismo caso leido de .txt y de Excel (ejemplo a mano y catalogo de 40 productos),misma ganancia y mismas cantidades en los dos formatos,"ejemplo: $52,000 y $52,000; catalogo: $1,728,300 y $1,728,300",OK
+15,"500 pruebas generadas por frase (""frase 0"" a ""frase 499"") contra fuerza bruta",500 de 500 pasan,500 de 500,OK

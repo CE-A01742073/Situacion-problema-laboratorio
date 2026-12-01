@@ -1,0 +1,21 @@
+n,variante,instancias,certificadas,seg_promedio,nodos_promedio,brecha_prom_pct,brecha_max_pct
+25,1. Reporte 3: cota peso/volumen + voraz simple,12,0,3.0027,538837,36.3222,52.597
+25,2. + voraz adaptativo,12,0,3.004,513472,34.526,52.597
+25,3. Cota combinada sola + voraz adaptativo,12,11,0.3107,168824,0.1569,1.883
+25,4. Todas las cotas + voraz simple,12,11,0.426,6657,2.9844,35.8133
+25,5. Final: todas las cotas + voraz adaptativo,12,12,0.0321,1768,0.0,0.0
+50,1. Reporte 3: cota peso/volumen + voraz simple,12,0,3.0021,626432,51.5438,58.5352
+50,2. + voraz adaptativo,12,0,3.002,564842,49.7143,54.5879
+50,3. Cota combinada sola + voraz adaptativo,12,10,0.5127,292539,0.2011,1.3997
+50,4. Todas las cotas + voraz simple,12,8,1.0791,14670,6.3423,27.5863
+50,5. Final: todas las cotas + voraz adaptativo,12,12,0.0243,1649,0.0,0.0
+100,1. Reporte 3: cota peso/volumen + voraz simple,12,0,3.0007,1134144,58.3913,63.9921
+100,2. + voraz adaptativo,12,0,3.0005,1033792,57.7642,63.9921
+100,3. Cota combinada sola + voraz adaptativo,12,10,0.5821,326542,0.156,1.0652
+100,4. Todas las cotas + voraz simple,12,11,0.5019,23553,1.7637,21.1647
+100,5. Final: todas las cotas + voraz adaptativo,12,12,0.063,5516,0.0,0.0
+200,1. Reporte 3: cota peso/volumen + voraz simple,12,0,3.0005,1269013,61.4752,68.2992
+200,2. + voraz adaptativo,12,0,3.0004,1179818,61.4312,68.2992
+200,3. Cota combinada sola + voraz adaptativo,12,5,1.781,851859,0.6198,1.9235
+200,4. Todas las cotas + voraz simple,12,10,1.0427,62003,0.5114,4.4919
+200,5. Final: todas las cotas + voraz adaptativo,12,12,0.3999,30779,0.0,0.0

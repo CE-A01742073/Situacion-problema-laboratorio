@@ -1,0 +1,7 @@
+# Ejemplo resuelto a mano en la ficha descriptiva (Reporte 1)
+# contenedor: nombre peso_maximo volumen_util
+Prueba 600kg 3000L
+# producto: nombre peso volumen ganancia disponibles
+Motor_40HP 100kg 500L $8000 3u
+Motor_115HP 200kg 900L $18000 2u
+Caja_Helices 60kg 200L $5000 4u

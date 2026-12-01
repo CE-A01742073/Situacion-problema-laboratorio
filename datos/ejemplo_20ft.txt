@@ -1,0 +1,7 @@
+# Ejemplo de entrada de la ficha descriptiva (Reporte 1)
+20ft 21700kg 28000L
+Motor_40HP 105kg 450L $9000 40u
+Motor_115HP 210kg 900L $20000 25u
+Bateria_Marina 28kg 15L $1200 300u
+Caja_Helices 60kg 100L $5000 50u
+Caja_Chalecos 15kg 250L $3000 60u
